@@ -1,0 +1,1463 @@
+/* ========================================
+   1. ROOT VARIABLES
+======================================== */
+:root {
+  /* Font family */
+  --font-primary: "Mona Sans", sans-serif;
+
+  /* Font weights */
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 700;
+
+  /* Display headings */
+  --display-1: 90px;
+  --display-2: 54px;
+  --display-3: 34px;
+  --display-4: 28px;
+
+  /* Heading sizes */
+  --h1: 54px;
+  --h2: 38px;
+  --h3: 24px;
+  --h4: 22px;
+  --h5: 18px;
+  --h6: 16px;
+
+  /* Body sizes */
+  --body-large: 24px;
+  --body-default: 18px;
+  --body-small: 14px;
+
+  /* Text sizes */
+  --text-400: 24px;
+  --text-300: 20px;
+  --text-200: 18px;
+  --text-100: 16px;
+}
+
+
+
+
+/* Colors */
+/* Neutral Colors */
+/* Typography */
+/* Font Sizes */
+/* Font Weights */
+/* Line Heights */
+/* Spacing */
+/* Shadows */
+/* Border Radius */
+
+/* ========================================
+   2. BASE
+======================================== */
+
+/* Reset */
+/* HTML */
+/* Body */
+/* Links */
+/* Images */
+
+
+/*
+Theme Name: Web Dev Soltan
+Description: Base design system
+Author: Viorel Soltan
+*/
+
+/* =========================================================
+   01. FONTS
+========================================================= */
+
+@font-face {
+  font-family: "Mona Sans";
+  src: url("../fonts/MonaSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mona Sans";
+  src: url("../fonts/MonaSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mona Sans";
+  src: url("../fonts/MonaSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* =========================================================
+   02. ROOT VARIABLES
+========================================================= */
+
+:root {
+
+  /* -------------------------------------------------------
+     Font
+  ------------------------------------------------------- */
+
+  --font-primary: "Mona Sans", sans-serif;
+
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-bold: 700;
+
+
+  /* -------------------------------------------------------
+     Accent / Primary
+  ------------------------------------------------------- */
+
+  --color-primary: #110F0E;
+
+
+  /* -------------------------------------------------------
+     Secondary
+  ------------------------------------------------------- */
+
+  --color-secondary: #F5F6F8;
+
+
+  /* -------------------------------------------------------
+     Neutral colors
+  ------------------------------------------------------- */
+
+  --neutral-800: #151314;
+  --neutral-700: #2B2528;
+  --neutral-600: #4D464A;
+  --neutral-500: #766C72;
+  --neutral-400: #9F979C;
+  --neutral-300: #DBD3D3;
+  --neutral-200: #F9F6F6;
+  --neutral-100: #FFFFFF;
+
+
+  /* -------------------------------------------------------
+     Typography - Display
+  ------------------------------------------------------- */
+
+  --display-1: 90px;
+  --display-2: 54px;
+  --display-3: 34px;
+  --display-4: 28px;
+
+  --display-1-line: 94px;
+  --display-2-line: 66px;
+  --display-3-line: 44px;
+  --display-4-line: 40px;
+
+
+  /* -------------------------------------------------------
+     Typography - Headings
+  ------------------------------------------------------- */
+
+  --h1: 54px;
+  --h2: 38px;
+  --h3: 24px;
+  --h4: 22px;
+  --h5: 18px;
+  --h6: 16px;
+
+  --h1-line: 66px;
+  --h2-line: 50px;
+  --h3-line: 34px;
+  --h4-line: 28px;
+  --h5-line: 24px;
+  --h6-line: 22px;
+
+
+  /* -------------------------------------------------------
+     Typography - Body
+  ------------------------------------------------------- */
+
+  --body-large: 24px;
+  --body-default: 18px;
+  --body-small: 14px;
+
+  --body-large-line: 38px;
+  --body-default-line: 30px;
+  --body-small-line: 24px;
+
+
+  /* -------------------------------------------------------
+     Typography - Text Single
+  ------------------------------------------------------- */
+
+  --text-400: 24px;
+  --text-300: 20px;
+  --text-200: 18px;
+  --text-100: 16px;
+
+  --text-400-line: 26px;
+  --text-300-line: 22px;
+  --text-200-line: 20px;
+  --text-100-line: 18px;
+
+
+  /* -------------------------------------------------------
+     Layout
+  ------------------------------------------------------- */
+
+  --container-width: 1280px;
+  --container-padding: 15px;
+
+  --section-padding: 120px;
+  --section-padding-tablet: 80px;
+  --section-padding-mobile: 64px;
+
+
+  /* -------------------------------------------------------
+     Spacing
+  ------------------------------------------------------- */
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-120: 120px;
+
+
+  /* -------------------------------------------------------
+     Borders
+  ------------------------------------------------------- */
+
+  --border-width: 1px;
+  --border-color: var(--neutral-300);
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-full: 999px;
+
+
+  /* -------------------------------------------------------
+     Shadows
+  ------------------------------------------------------- */
+
+  --shadow-sm:
+    0 2px 6px rgba(21, 19, 20, 0.06);
+
+  --shadow-md:
+    0 8px 24px rgba(21, 19, 20, 0.10);
+
+  --shadow-lg:
+    0 16px 40px rgba(21, 19, 20, 0.14);
+
+
+  /* -------------------------------------------------------
+     Buttons
+  ------------------------------------------------------- */
+
+  --button-height: 56px;
+  --button-padding-x: 28px;
+  --button-radius: 48px;
+
+  --button-font-size: 16px;
+  --button-line-height: 18px;
+  --button-font-weight: 700;
+
+  --transition: 0.25s ease;
+}
+
+
+/* =========================================================
+   03. RESET
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  font-size: var(--body-default);
+  font-weight: var(--font-regular);
+  line-height: var(--body-default-line);
+  color: var(--neutral-800);
+  background-color: var(--neutral-100);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+p,
+ul,
+ol {
+  margin-top: 0;
+}
+
+ul,
+ol {
+  padding-left: 0;
+}
+
+figure,
+blockquote {
+  margin: 0;
+}
+
+
+/* =========================================================
+   04. TYPOGRAPHY
+========================================================= */
+
+/* ---------------------------------------------------------
+   Display
+--------------------------------------------------------- */
+
+.display-1,
+.display-2,
+.display-3,
+.display-4 {
+  margin: 0;
+
+  font-family: var(--font-primary);
+  font-weight: var(--font-medium);
+}
+
+.display-1 {
+  font-size: var(--display-1);
+  line-height: var(--display-1-line);
+}
+
+.display-2 {
+  font-size: var(--display-2);
+  line-height: var(--display-2-line);
+}
+
+.display-3 {
+  font-size: var(--display-3);
+  line-height: var(--display-3-line);
+}
+
+.display-4 {
+  font-size: var(--display-4);
+  line-height: var(--display-4-line);
+}
+
+
+/* ---------------------------------------------------------
+   Headings
+--------------------------------------------------------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  margin-top: 0;
+  margin-bottom: 0;
+
+  font-family: var(--font-primary);
+}
+
+h1,
+.h1 {
+  font-size: var(--h1);
+  line-height: var(--h1-line);
+  font-weight: var(--font-bold);
+}
+
+h2,
+.h2 {
+  font-size: var(--h2);
+  line-height: var(--h2-line);
+  font-weight: var(--font-medium);
+}
+
+h3,
+.h3 {
+  font-size: var(--h3);
+  line-height: var(--h3-line);
+  font-weight: var(--font-medium);
+}
+
+h4,
+.h4 {
+  font-size: var(--h4);
+  line-height: var(--h4-line);
+  font-weight: var(--font-medium);
+}
+
+h5,
+.h5 {
+  font-size: var(--h5);
+  line-height: var(--h5-line);
+  font-weight: var(--font-medium);
+}
+
+h6,
+.h6 {
+  font-size: var(--h6);
+  line-height: var(--h6-line);
+  font-weight: var(--font-medium);
+}
+
+
+/* ---------------------------------------------------------
+   Body
+--------------------------------------------------------- */
+
+.body-large {
+  font-size: var(--body-large);
+  line-height: var(--body-large-line);
+  font-weight: var(--font-regular);
+}
+
+.body-default {
+  font-size: var(--body-default);
+  line-height: var(--body-default-line);
+  font-weight: var(--font-regular);
+}
+
+.body-small {
+  font-size: var(--body-small);
+  line-height: var(--body-small-line);
+  font-weight: var(--font-regular);
+}
+
+
+/* ---------------------------------------------------------
+   Text Single
+--------------------------------------------------------- */
+
+.text-400 {
+  font-size: var(--text-400);
+  line-height: var(--text-400-line);
+}
+
+.text-300 {
+  font-size: var(--text-300);
+  line-height: var(--text-300-line);
+}
+
+.text-200 {
+  font-size: var(--text-200);
+  line-height: var(--text-200-line);
+}
+
+.text-100 {
+  font-size: var(--text-100);
+  line-height: var(--text-100-line);
+}
+
+
+/* Text weights */
+
+.text-regular {
+  font-weight: var(--font-regular);
+}
+
+.text-medium {
+  font-weight: var(--font-medium);
+}
+
+.text-bold {
+  font-weight: var(--font-bold);
+}
+
+
+/* Text uppercase */
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   05. RICH TEXT
+========================================================= */
+
+.rich-text {
+  font-family: var(--font-primary);
+  font-size: var(--body-default);
+  line-height: var(--body-default-line);
+  font-weight: var(--font-regular);
+}
+
+.rich-text > *:first-child {
+  margin-top: 0;
+}
+
+.rich-text > *:last-child {
+  margin-bottom: 0;
+}
+
+.rich-text p {
+  margin: 0 0 20px;
+}
+
+.rich-text strong,
+.rich-text b {
+  font-weight: var(--font-bold);
+}
+
+.rich-text a {
+  color: var(--neutral-800);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.rich-text a:hover {
+  opacity: 0.7;
+}
+
+.rich-text ul,
+.rich-text ol {
+  margin: 0 0 20px;
+  padding-left: 24px;
+}
+
+.rich-text ul {
+  list-style: disc;
+}
+
+.rich-text ol {
+  list-style: decimal;
+}
+
+.rich-text li {
+  margin-bottom: 0;
+  padding-left: 4px;
+}
+
+.rich-text h1,
+.rich-text h2,
+.rich-text h3,
+.rich-text h4,
+.rich-text h5,
+.rich-text h6 {
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+.rich-text blockquote {
+  margin: 32px 0;
+  padding-left: 24px;
+
+  border-left: 3px solid var(--neutral-300);
+}
+
+
+/* =========================================================
+   06. LINKS
+========================================================= */
+
+.link {
+  color: var(--neutral-800);
+  transition: color var(--transition);
+}
+
+.link:hover {
+  color: var(--neutral-500);
+}
+
+
+/* =========================================================
+   07. BUTTONS
+========================================================= */
+
+.btn {
+  /* min-height: var(--button-height);
+  padding: 0 var(--button-padding-x); */
+  padding: 20px 38px;
+  border: 1px solid transparent;
+  border-radius: var(--button-radius);
+  font-family: var(--font-primary);
+  font-size: var(--button-font-size);
+  line-height: var(--button-line-height);
+  font-weight: var(--button-font-weight);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition:
+    color var(--transition),
+    background-color var(--transition),
+    border-color var(--transition),
+    opacity var(--transition),
+    box-shadow var(--transition);
+}
+
+
+/* Primary button */
+
+.btn-primary {
+  color: var(--neutral-100);
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  color: var(--color-primary);
+   background-color: transparent;
+  border-color: var(--color-primary);
+  transform: scale3d(1.02, 1.02, 1.01);
+}
+
+
+
+/* Secondary button */
+
+.btn-secondary {
+  color: var(--color-primary);
+  background-color: var(--neutral-100);
+  border: 1px solid var(--neutral-300);
+}
+
+.btn-secondary:hover {
+  color: var(--neutral-100);
+  background-color: var(--color-primary);
+  transform: scale3d(1.02, 1.02, 1.01);
+}
+
+
+.btn-white {
+  color: var(--neutral-800);
+  background-color: var(--neutral-100);
+  border-color: var(--neutral-100);
+}
+
+.btn-white:hover {
+    border-color: var(--neutral-100);
+    color: var(--neutral-100);
+    background-color: #0000;
+    transform: scale3d(1.02, 1.02, 1.01);
+}
+
+.btn-transparent {
+   border-color: var(--neutral-100);
+    color: var(--neutral-100);
+    background-color: #0000;
+}
+
+.btn-transparent:hover {
+    color: var(--neutral-800);
+    background-color: #fff;
+}
+
+
+/* Small button */
+
+.btn-small {
+  min-height: 48px;
+  padding: 0 24px;
+
+  font-size: 14px;
+  line-height: 18px;
+}
+
+
+/* Large button */
+
+.btn-large {
+  min-height: 64px;
+  padding: 0 32px;
+}
+
+
+/* Button disabled */
+
+.btn:disabled,
+.btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* Button focus */
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   08. CONTAINER
+========================================================= */
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+
+  margin-right: auto;
+  margin-left: auto;
+
+  padding-right: var(--container-padding);
+  padding-left: var(--container-padding);
+}
+
+
+/* Full width container */
+
+.container-fluid {
+  width: 100%;
+  padding-right: var(--container-padding);
+  padding-left: var(--container-padding);
+}
+
+
+/* =========================================================
+   09. SECTION
+========================================================= */
+
+.section {
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+}
+
+.section-small {
+  padding-top: var(--space-80);
+  padding-bottom: var(--space-80);
+}
+
+.section-large {
+  padding-top: var(--space-120);
+  padding-bottom: var(--space-120);
+}
+
+
+/* =========================================================
+   10. GRID
+========================================================= */
+
+.grid {
+  display: grid;
+}
+
+.grid-1 {
+  grid-template-columns: 1fr;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+
+/* Grid gaps */
+
+.gap-4 {
+  gap: var(--space-4);
+}
+
+.gap-8 {
+  gap: var(--space-8);
+}
+
+.gap-12 {
+  gap: var(--space-12);
+}
+
+.gap-16 {
+  gap: var(--space-16);
+}
+
+.gap-24 {
+  gap: var(--space-24);
+}
+
+.gap-32 {
+  gap: var(--space-32);
+}
+
+.gap-40 {
+  gap: var(--space-40);
+}
+
+.gap-48 {
+  gap: var(--space-48);
+}
+
+.gap-64 {
+  gap: var(--space-64);
+}
+
+
+/* =========================================================
+   11. FLEX
+========================================================= */
+
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+
+/* Align */
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.items-stretch {
+  align-items: stretch;
+}
+
+
+/* Justify */
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+
+/* Common combinations */
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =========================================================
+   12. SPACING UTILITIES
+========================================================= */
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mt-8 {
+  margin-top: var(--space-8);
+}
+
+.mt-16 {
+  margin-top: var(--space-16);
+}
+
+.mt-24 {
+  margin-top: var(--space-24);
+}
+
+.mt-32 {
+  margin-top: var(--space-32);
+}
+
+.mt-48 {
+  margin-top: var(--space-48);
+}
+
+.mt-64 {
+  margin-top: var(--space-64);
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.mb-8 {
+  margin-bottom: var(--space-8);
+}
+
+.mb-16 {
+  margin-bottom: var(--space-16);
+}
+
+.mb-24 {
+  margin-bottom: var(--space-24);
+}
+
+.mb-32 {
+  margin-bottom: var(--space-32);
+}
+
+.mb-48 {
+  margin-bottom: var(--space-48);
+}
+
+.mb-64 {
+  margin-bottom: var(--space-64);
+}
+
+
+/* =========================================================
+   13. WIDTH / DISPLAY UTILITIES
+========================================================= */
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-full {
+  max-width: 100%;
+}
+
+.d-none {
+  display: none;
+}
+
+.d-block {
+  display: block;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   14. TEXT ALIGNMENT
+========================================================= */
+
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+
+/* =========================================================
+   15. COLORS
+========================================================= */
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-white {
+  color: var(--neutral-100);
+}
+
+.text-muted {
+  color: var(--neutral-500);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-white {
+  background-color: var(--neutral-100);
+}
+
+.bg-light {
+  background-color: var(--neutral-200);
+}
+
+
+/* =========================================================
+   16. BORDERS
+========================================================= */
+
+.border {
+  border: var(--border-width) solid var(--border-color);
+}
+
+.border-top {
+  border-top: var(--border-width) solid var(--border-color);
+}
+
+.border-bottom {
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+
+.rounded-sm {
+  border-radius: var(--border-radius-sm);
+}
+
+.rounded-md {
+  border-radius: var(--border-radius-md);
+}
+
+.rounded-lg {
+  border-radius: var(--border-radius-lg);
+}
+
+.rounded-full {
+  border-radius: var(--border-radius-full);
+}
+
+
+/* =========================================================
+   17. SHADOWS
+========================================================= */
+
+.shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.shadow-md {
+  box-shadow: var(--shadow-md);
+}
+
+.shadow-lg {
+  box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   18. ACCESSIBILITY
+========================================================= */
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+
+  z-index: 9999;
+
+  padding: 12px 16px;
+
+  color: var(--neutral-100);
+  background: var(--color-primary);
+
+  border-radius: var(--border-radius-sm);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+
+/* =========================================================
+   19. RESPONSIVE
+========================================================= */
+
+@media (max-width: 1199px) {
+
+  :root {
+    --container-padding: 32px;
+  }
+
+  .display-1 {
+    font-size: 76px;
+    line-height: 82px;
+  }
+
+  .display-2 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  .display-3 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 991px) {
+
+  :root {
+    --container-padding: 24px;
+    --section-padding: var(--section-padding-tablet);
+  }
+
+  .display-1 {
+    font-size: 64px;
+    line-height: 70px;
+  }
+
+  .display-2 {
+    font-size: 44px;
+    line-height: 54px;
+  }
+
+  .display-3 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  h1,
+  .h1 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  h2,
+  .h2 {
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 767px) {
+
+  :root {
+    --container-padding: 20px;
+    --section-padding: var(--section-padding-mobile);
+  }
+
+  /* Display */
+
+  .display-1 {
+    font-size: 48px;
+    line-height: 54px;
+  }
+
+  .display-2 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .display-3 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .display-4 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+
+  /* Headings */
+
+  h1,
+  .h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  h2,
+  .h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  h3,
+  .h3 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  h4,
+  .h4 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+
+  /* Body */
+
+  .body-large {
+    font-size: 20px;
+    line-height: 32px;
+  }
+
+
+  /* Grid */
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+
+  /* Flex */
+
+  .flex-mobile-column {
+    flex-direction: column;
+  }
+
+
+  /* Buttons */
+
+  .btn {
+    width: 100%;
+  }
+
+  .btn-small {
+    width: auto;
+  }
+
+
+  /* Sections */
+
+  .section-small {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section-large {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}
+
+
+@media (max-width: 479px) {
+
+  :root {
+    --container-padding: 16px;
+  }
+
+  .display-1 {
+    font-size: 42px;
+    line-height: 48px;
+  }
+
+  .display-2 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  h1,
+  .h1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  h2,
+  .h2 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .btn {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+/* ========================================
+   HEADINGS
+======================================== */
+
+h1, .h1 {
+  font-size: 54px;
+  line-height: 1.222;
+  font-weight: 500;
+}
+
+h2, .h2 {
+  font-size: 38px;
+  line-height: 1.316;
+  font-weight: 500;
+}
+
+h3, .h3 {
+  font-size: 24px;
+  line-height: 1.417;
+  font-weight: 500;
+}
+
+h4, .h4 {
+  font-size: 22px;
+  line-height: 1.273;
+  font-weight: 500;
+}
+
+h5, .h5 {
+  font-size: 18px;
+  line-height: 1.333;
+  font-weight: 500;
+}
+
+h6, .h6 {
+  font-size: 16px;
+  line-height: 1.375;
+  font-weight: 500;
+}
+
+
+[type="text"],
+ [type="email"],
+[type="tel"],
+ textarea,
+select {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0;
+  color: var(--neutral-100);
+  padding: 16px 0;
+  transition: all 0.3s ease;
+}
+input:focus,
+textarea:focus {
+  outline: none;
+  border-bottom-color: var(--neutral-100);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.form-textarea-wrapper {
+  margin-bottom: var(--space-32);
+}
+
+.form-bottom {
+  margin-bottom: 20px;
+}
+
+
+
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: #ffffff; 
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+
+/* Body */
+/* Rich Text */
+
+/* ========================================
+   4. BUTTONS
+======================================== */
+
+/* Primary */
+/* Secondary */
+/* Outline */
+/* Hover / Focus */
+
+/* ========================================
+   5. LAYOUT
+======================================== */
+
+/* Container */
+/* Grid */
+/* Flex */
+/* Spacing Utilities */
