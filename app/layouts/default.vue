@@ -49,7 +49,7 @@ onUnmounted(() => {
 .back-to-top {
   position: fixed;
   right: 30px;
-  bottom: 30px;
+  bottom: 70px;
   z-index: 99;
   display: flex;
   align-items: center;
