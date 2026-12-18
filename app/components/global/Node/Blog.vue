@@ -1,6 +1,6 @@
 <template>
   <Head>
-  <Title>{{ props.metatags?.meta?.find(m => m.name === 'title')?.content || title }}</Title>
+  <Title>{{ props.metatags?.meta?.find(m => m.name === 'title')?.content || title }} | Construktion </Title>
 
   <Meta
     name="description"
