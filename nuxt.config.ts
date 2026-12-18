@@ -15,6 +15,12 @@ export default defineNuxtConfig({
     serverApiProxy: false, 
   }
   
-
+  app: {
+    pageTransition: {
+      name: 'page',
+      mode: 'out-in',
+      duration: 300
+    }
+  }
   
 })
