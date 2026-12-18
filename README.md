@@ -56,7 +56,7 @@ how every element looks.
  
 ### Prerequisites
  
-- A recent Node.js (Nuxt 4.6 needs Node 22.22.3+ or 24.15+; check the Nuxt docs for the current requirement)
+- A recent Node.js (Nuxt 4.7 needs Node 22.22.3+ or 24.15+; check the Nuxt docs for the current requirement)
 - A Drupal backend running Lupus Decoupled that exposes the `/ce-api` endpoint
   (see [Backend requirements](#backend-requirements-private-repository))
  
