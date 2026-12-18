@@ -110,7 +110,7 @@ const items = computed(() =>
 <style lang="css" scoped>
 
 .blog-page { background: var(--color-secondary); }
-
+:global(.blog-view .main-header img) { filter: brightness(0); }   
 .blog-head { max-width: 720px; margin: 0 auto 80px; text-align: center; }
 
 
