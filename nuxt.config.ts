@@ -11,7 +11,7 @@ export default defineNuxtConfig({
   ],
   css: ['~/assets/css/main.css'],
   drupalCe: {
-    drupalBaseUrl: 'https://dev-construktion.pantheonsite.io',
+    drupalBaseUrl: process.env.NUXT_PUBLIC_DRUPAL_CE_DRUPAL_BASE_URL,
     serverApiProxy: false, 
   }
   
