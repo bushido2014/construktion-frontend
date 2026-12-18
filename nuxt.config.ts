@@ -13,7 +13,7 @@ export default defineNuxtConfig({
   drupalCe: {
     drupalBaseUrl: 'https://dev-construktion.pantheonsite.io',
     serverApiProxy: false, 
-  }
+  },
   
   app: {
     pageTransition: {
