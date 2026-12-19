@@ -4,7 +4,7 @@ A multi-page website for a construction company, built as a **decoupled (headles
 Drupal 11 is the content backend. This repository is the **Nuxt 4** frontend that renders it through
 [Lupus Decoupled Drupal](https://www.drupal.org/project/lupus_decoupled).
  
-**Live demo:** https://construktion-frontend.netlify.app/
+**Live demo:** https://construktion-frontend.vercel.app/
  
 > The Drupal backend lives in a separate, private repository. This repo contains the complete frontend
 > plus documentation of the API contract, so you can see how a real-world Lupus Decoupled + Nuxt
@@ -20,7 +20,7 @@ Drupal 11 is the content backend. This repository is the **Nuxt 4** frontend tha
   and honeypot spam protection
 - SEO metadata (title, canonical, Open Graph) coming from the Drupal Metatag module
 - Responsive layout built from design tokens (CSS variables) and a small set of utility classes
-- Deployed on Netlify
+- Deployed on Vercel
  
 ## Tech stack
  
@@ -32,7 +32,7 @@ Drupal 11 is the content backend. This repository is the **Nuxt 4** frontend tha
 | Icons | `@nuxt/icon` (Iconify) |
 | Carousels | `nuxt-swiper` |
 | Lint | `@nuxt/eslint` |
-| Hosting | Netlify |
+| Hosting | Vercel |
 | Font | Mona Sans |
  
 ## Architecture
@@ -42,7 +42,7 @@ Editors ──► Drupal 11 (Pantheon)
               │  Lupus Decoupled + Custom Elements
               │  GET /ce-api/<path>   → one JSON response per page
               ▼
-        Nuxt 4 frontend (this repo) ──► Netlify
+        Nuxt 4 frontend (this repo) ──► Vercel
               │  a wildcard route fetches the page;
               │  each custom element in the response is rendered by a Vue component
               ▼
@@ -223,12 +223,12 @@ Configuration notes:
  
 ## Deployment
  
-Deployed on Netlify from this repository.
+Deployed on Vercel from this repository.
  
 1. Create the site from the repository.
 2. Add the environment variable `NUXT_PUBLIC_DRUPAL_CE_DRUPAL_BASE_URL`.
 3. Redeploy after changing environment variables.
-4. In Drupal, set the Frontend Base URL to the Netlify (or custom domain) URL.
+4. In Drupal, set the Frontend Base URL to the Vercel (or custom domain) URL.
  
 If you see CORS errors, make sure the backend allows the frontend origin.
  
