@@ -82,7 +82,7 @@ npx eslint .             # lint (add --fix to auto-fix)
 |---|---|
 | `NUXT_PUBLIC_DRUPAL_CE_DRUPAL_BASE_URL` | Base URL of the Drupal backend, without a trailing slash |
  
-The module reads this variable at runtime, so no backend address is committed to the repository.
+The Drupal backend URL is configured through an environment variable and is not hardcoded in the repository.
 `.env` is git-ignored; `.env.example` shows the expected format.
  
 `nuxt.config.ts` (simplified):
@@ -248,6 +248,3 @@ If you see CORS errors, make sure the backend allows the frontend origin.
 - **Icons:** Font Awesome Free, through Iconify (see the Font Awesome Free license).
 - **Photography:** placeholder images from the template (Unsplash/Pexels sources); replace with your own before production use.
  
-## License
- 
-TODO: add a `LICENSE` file for the code before publishing. Third-party assets keep their own licenses (see above).
